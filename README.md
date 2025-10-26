@@ -1,8 +1,8 @@
 # Monarch Personal Website - Mail Backend
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT) ## 📜 Overview
+## 📜 Overview
 
-This repository contains the backend service responsible for handling contact form submissions from the [Monarch Personal Website Frontend]([Link to your Frontend Repo]). It uses Node.js, Express, and the SendGrid API to receive form data and send email notifications reliably.
+This repository contains the backend service responsible for handling contact form submissions from the [Monarch Personal Website Frontend](https://github.com/Elijah59yf/Monarch-FE). It uses Node.js, Express, and the SendGrid API to receive form data and send email notifications reliably.
 
 ---
 
@@ -40,8 +40,8 @@ This repository contains the backend service responsible for handling contact fo
 
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/](https://github.com/)[your-username]/[your-repo-name].git
-    cd [your-repo-name]
+    git clone [https://github.com/Elijah59yf/Monarch-Mail-BE.git](https://github.com/Elijah59yf/Monarch-Mail-BE.git)
+    cd Monarch-Mail-BE
     ```
 2.  **Install dependencies:**
     ```bash
@@ -51,8 +51,8 @@ This repository contains the backend service responsible for handling contact fo
     ```dotenv
     # .env
     SENDGRID_API_KEY=SG.YourActualGeneratedApiKey...
-    SENDGRID_VERIFIED_SENDER=your_verified_sender@example.com
-    EMAIL_USER=your_recipient_email@example.com
+    SENDGRID_VERIFIED_SENDER=your_verified_sender@example.com # e.g., your verified Gmail
+    EMAIL_USER=your_recipient_email@example.com  # Where you want to receive notifications
     # Optional:
     # NODE_ENV=development
     # PORT=3000
@@ -90,13 +90,13 @@ The PM2 process is configured to start automatically on system boot using `pm2 s
 
 ## 🤝 Contributing
 
-This is a service component for a personal project. Issues or suggestions related to its integration with the main site are welcome via the [frontend repository's issues page]([Link to Frontend Repo Issues]).
+Suggestions and feedback are welcome! Feel free to check the [issues page](https://github.com/Elijah59yf/Monarch-Mail-BE/issues).
 
 ---
 
 ## 📝 License
 
-Distributed under the MIT License. See `LICENSE` file for more information (if you add one).
+Currently unlicensed.
 
 ---
 
